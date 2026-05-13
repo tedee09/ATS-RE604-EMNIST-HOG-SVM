@@ -1,4 +1,9 @@
-# RE604 EMNIST HOG SVM Classification
+# ATS RE604 EMNIST HOG SVM Classification
+
+Nama: Septedy Indrajannah  
+NIM: 4222211006  
+Mata Kuliah: Machine Vision / Computer Vision  
+Kode Mata Kuliah: RE604
 
 This project is a midterm project for the Machine Vision / Computer Vision course.
 

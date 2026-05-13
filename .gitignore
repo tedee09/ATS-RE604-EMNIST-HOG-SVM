@@ -1,0 +1,6 @@
+dataset/
+*.csv
+*.zip
+*.npy
+__pycache__/
+.ipynb_checkpoints/
